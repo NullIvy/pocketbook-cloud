@@ -30,7 +30,7 @@ window.APP_CONFIG = {
   OWNER_NAME: 'there',
   CURRENCY: 'IDR',
   LOCALE: 'id-ID',
-  CONSULT: { NAME: 'Rifi', WHATSAPP: '', ROLE: 'Money companion · Pocketbook' },
+  CONSULT: { NAME: 'Rifi', WHATSAPP: '6281289241512', ROLE: 'Money companion · Pocketbook' },
   SETUP_WIZARD: true,
   CLOUD: true,       // Pocketbook Cloud: sign in with email, data in Cloudflare D1
   INVITE: true,      // sign-up asks for the invite code you give out
