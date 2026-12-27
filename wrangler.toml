@@ -1,0 +1,14 @@
+name = "pocketbook"
+main = "backend/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "."
+binding = "ASSETS"
+not_found_handling = "none"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pocketbook"
+database_id = "d8e59615-9797-421f-bcd5-052c8a8a90cd"
